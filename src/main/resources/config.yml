@@ -1,0 +1,106 @@
+# ============================================================
+# MinxAegis Configuration - All-in-One Virtual Admin & Security
+# ============================================================
+
+# 1. Smart World Cleanup
+cleanup:
+  enabled: true
+  # Regular timer in minutes (30 = every 30 minutes)
+  interval-minutes: 30
+  # Emergency trigger if too many dropped items exist in the world
+  emergency-item-threshold: 300
+  # Warning times before cleanup (in seconds)
+  warnings:
+    two-minutes: true
+    countdown-from: 10
+  sounds:
+    tick: "UI_BUTTON_CLICK"
+    complete: "ENTITY_EXPERIENCE_ORB_PICKUP"
+  # Partial Mob Limiter (keeps farms alive!)
+  mob-limiter:
+    enabled: true
+    # Trigger only if a chunk has between min-mobs and max-mobs (or more)
+    trigger-threshold: 20
+    # Remove only 8-9 extra mobs instead of wiping the whole farm
+    remove-min: 8
+    remove-max: 9
+    # Protected entities (never removed)
+    protect-nametagged: true
+    protect-villagers: true
+    protect-iron-golems: true
+    protect-tamed-pets: true
+
+# 2. High-Security Anti-Lag Machine Scanner (4-6 seconds detection)
+lag-guard:
+  enabled: true
+  tps-trigger: 17.5
+  # Detection window in seconds before wiping & banning
+  analysis-seconds: 5
+  # Redstone / Piston updates threshold per chunk within analysis window
+  redstone-update-threshold: 120
+  # Automatically set lag machine blocks to AIR
+  destroy-machine: true
+  # Automatically ban builders with English screen reason
+  auto-ban-builders: true
+  # Whitelist normal farms (keep low false positives)
+  ignore-small-farms: true
+
+# 3. AI Anti-Cheat & X-Ray Support
+anticheat:
+  enabled: true
+  # Protect mobile / Bedrock players from ping false positives
+  max-ping-exempt: 250
+  checks:
+    fly: true
+    speed: true
+    killaura-reach: true
+    fast-break: true
+    suspicious-xray: true
+  # Violations required before auto-ban
+  max-violations: 8
+  auto-ban: true
+
+# 4. Auto Chat Moderation
+chat-mod:
+  enabled: true
+  anti-spam: true
+  spam-cooldown-ms: 1500
+  block-server-ips: true
+  block-links: true
+  blocked-words:
+    - "fuck"
+    - "bitch"
+    - "asshole"
+    - "mc"
+    - "bc"
+  auto-mute-minutes: 10
+
+# 5. Auto Giveaway Bot
+giveaway:
+  enabled: true
+  # Random giveaway every 5 to 10 hours
+  random:
+    enabled: true
+    min-hours: 5
+    max-hours: 10
+    rewards:
+      - "DIAMOND:16"
+      - "GOLDEN_APPLE:8"
+      - "NETHERITE_INGOT:2"
+  # Big Weekly Giveaway: Every Sunday at 1:00 AM IST
+  weekly:
+    enabled: true
+    day-of-week: "SUNDAY"
+    hour-ist: 1
+    minute-ist: 0
+    reward-command: "give {player} spawner 64"
+    reward-display: "64x Iron Golem Spawners"
+
+# 6. Admin Bot (TAB + Patrol)
+admin-bot:
+  enabled: true
+  name: "MinxAegis"
+  display-prefix: "&c&l[AI ADMIN] &f"
+  ping-min: 42
+  ping-max: 48
+  patrol-interval-seconds: 45
