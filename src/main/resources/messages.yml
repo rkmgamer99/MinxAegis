@@ -1,0 +1,67 @@
+# ============================================================
+# MinxAegis Messages & Custom Ban Screens (100% Customizable)
+# Supports '&' color codes and placeholders
+# ============================================================
+
+prefix: "&c&l[MinxAegis] &7"
+
+# 1. Smart World Cleanup Messages
+cleanup:
+  warning-two-minutes-chat: "&eGround items & extra mobs will be cleaned up in &c2 minutes&e!"
+  warning-two-minutes-title: "&c&lCLEANUP IN 2 MIN"
+  warning-two-minutes-subtitle: "&7Pick up your valuable dropped items!"
+
+  countdown-chat: "&eWorld cleanup in &c{seconds}&e seconds..."
+  countdown-title: "&c&l{seconds}"
+  countdown-subtitle: "&eCleaning up in {seconds}s..."
+
+  emergency-chat: "&c&lHIGH ENTITY LOAD! &eEmergency cleanup starting in &c10 seconds&e..."
+
+  complete-chat: "&aCleanup complete! Removed &f{items} &adropped items and &f{mobs} &aextra mobs."
+  complete-title: "&a&lCLEANUP DONE"
+  complete-subtitle: "&7Removed {items} items & {mobs} extra mobs."
+
+# 2. Custom Ban Screens (Shown on Player Kick Screen in English)
+bans:
+  lag-machine: |
+    &c&lYou have been BANNED from this server!
+
+    &7Reason: &fBuilding a Lag Machine
+    &7Action: &fMachine destroyed & builders banned.
+    &7Details: &eDetected by MinxAegis AI ({seconds}s scan)
+    &7Appeals: &fContact the server owner.
+
+  anticheat: |
+    &c&lYou have been BANNED from this server!
+
+    &7Reason: &fHacking / Illegal Client Detected ({check})
+    &7Details: &eFlagged by MinxAegis AI Anti-Cheat
+    &7Appeals: &fContact the server owner.
+
+  xray: |
+    &c&lYou have been BANNED from this server!
+
+    &7Reason: &fSuspicious X-Ray Mining Detected
+    &7Details: &eFlagged by MinxAegis AI
+    &7Appeals: &fContact the server owner.
+
+# 3. Chat Moderation Messages
+chat-mod:
+  spam-warning: "&cPlease stop spamming! Wait a moment between messages."
+  blocked-ip: "&cAdvertising other server IPs or links is not allowed!"
+  blocked-word: "&cWatch your language! That word is not allowed."
+  auto-muted: "&cYou have been muted for {minutes} minutes for repeated violations."
+
+# 4. Auto Giveaway Messages
+giveaway:
+  starting-soon: "&6&l[GIVEAWAY] &eA giveaway for &a{reward} &eis starting in &c{seconds}s&e!"
+  winner-broadcast: "&6&l[GIVEAWAY] &aCongratulations &f{player}&a! You won &e{reward}&a!"
+  winner-title: "&6&lYOU WON!"
+  winner-subtitle: "&eReward: {reward}"
+  no-players: "&7[GIVEAWAY] Skipped giveaway because no players are online."
+
+# 5. Admin & GUI Messages
+admin:
+  no-permission: "&cYou do not have permission to use this command."
+  reloaded: "&aMinxAegis configuration and messages reloaded successfully!"
+  module-toggled: "&eModule &f{module} &eis now &l{state}&e."
