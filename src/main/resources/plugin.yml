@@ -1,0 +1,21 @@
+name: MinxAegis
+version: '1.0.0'
+main: com.minxsmp.aegis.MinxAegis
+api-version: '1.21'
+author: minx_gamer
+description: All-in-One Virtual Admin, Anti-Lag Machine, Anti-Cheat, Smart Cleanup & Giveaway Plugin for Minxsmp.
+
+commands:
+  minxaegis:
+    description: Opens the MinxAegis Control GUI menu or manages modules.
+    aliases: [aegis, minxai, ma]
+    permission: minxaegis.admin
+    usage: /minxaegis
+
+permissions:
+  minxaegis.admin:
+    description: Full access to MinxAegis GUI, logs, bot controls, and settings.
+    default: op
+  minxaegis.bypass:
+    description: Bypass chat moderation and anti-cheat checks.
+    default: op
